@@ -1,4 +1,4 @@
-# AEO API MCP
+# AEO API
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,157 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AEO API MCP is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://aeoapi.dev/
+AEO API provides AI search visibility tools that help brands track mentions and citations across generative AI platforms. It offers analytics endpoints for platforms like ChatGPT, Perplexity, Gemini, Claude, Copilot, Google AI Overviews, Grok, and Brave, enabling businesses to monitor and optimize their presence in answer engines and generative content. The service includes a free AI visibility audit and API access for integration into products.
+
+**Areas:** Company · AI · SearchVisibility · Analytics · GenerativeAI
+
+## AEO API on APIs.io
+
+Everything profiled for AEO API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aeoapi-dev/](https://apis.io/providers/aeoapi-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [AEO API Account API](https://apis.io/apis/aeoapi-dev/aeoapi-dev-account-api/) — The Account API from AEO API, for account.
+- [AEO API Analytics API](https://apis.io/apis/aeoapi-dev/aeoapi-dev-analytics-api/) — The Analytics API from AEO API, for analytics.
+- [AEO API Attribution API](https://apis.io/apis/aeoapi-dev/aeoapi-dev-attribution-api/) — The Attribution API from AEO API, for attribution.
+- [AEO API Brands API](https://apis.io/apis/aeoapi-dev/aeoapi-dev-brands-api/) — The Brands API from AEO API, for brands.
+- [AEO API Passages API](https://apis.io/apis/aeoapi-dev/aeoapi-dev-passages-api/) — The Passages API from AEO API, for passages.
+- [AEO API Prompts API](https://apis.io/apis/aeoapi-dev/aeoapi-dev-prompts-api/) — The Prompts API from AEO API, for prompts.
+- [AEO API Recommendations API](https://apis.io/apis/aeoapi-dev/aeoapi-dev-recommendations-api/) — The Recommendations API from AEO API, for recommendations.
+- [AEO API Reports API](https://apis.io/apis/aeoapi-dev/aeoapi-dev-reports-api/) — The Reports API from AEO API, for reports.
+- [AEO API Runs API](https://apis.io/apis/aeoapi-dev/aeoapi-dev-runs-api/) — The Runs API from AEO API, for runs.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Aeoapi Dev Webhooks](https://apis.io/asyncapis/aeoapi-dev/aeoapi-dev-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AEO API Agentic Access](https://apis.io/agentic-access/aeoapi-dev/aeoapi-dev-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AccuracyFixResponse](https://apis.io/schemas/aeoapi-dev/aeoapi-dev-accuracy-fix-response/)
+- [PatchBrandsBrandIdBrandConsolidatedInput](https://apis.io/schemas/aeoapi-dev/aeoapi-dev-patch-brands-brand-id-brand-consolidated-input/)
+- [ProfilePatch](https://apis.io/schemas/aeoapi-dev/aeoapi-dev-patch-brands-brand-id-profile-consolidated-input/)
+- [PostRunsRetrievalBenchmarkConsolidatedInput](https://apis.io/schemas/aeoapi-dev/aeoapi-dev-post-runs-retrieval-benchmark-consolidated-input/)
+- [PostRunsRetrievalRegressionConsolidatedInput](https://apis.io/schemas/aeoapi-dev/aeoapi-dev-post-runs-retrieval-regression-consolidated-input/)
+- [AssetContent](https://apis.io/schemas/aeoapi-dev/aeoapi-dev-put-brands-brand-id-evidence-kind-key-asset-document-consolidated-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Aeoapi Dev Context](https://apis.io/jsonld/aeoapi-dev/aeoapi-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AEO API API Rules](https://apis.io/rules/aeoapi-dev/aeoapi-dev-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AEO API Authentication](https://apis.io/security/aeoapi-dev/aeoapi-dev-authentication/)
+- [AEO API Domain Security](https://apis.io/security/aeoapi-dev/aeoapi-dev-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [AEO API Plans Pricing](https://apis.io/plans/aeoapi-dev/aeoapi-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://aeoapi.dev/)
+- [Documentation](https://aeoapi.dev/docs)
+- [Getting started](https://aeoapi.dev/docs/mcp)
+- [API reference](https://aeoapi.dev/docs/api-reference)
+- [Pricing](https://aeoapi.dev/pricing)
+- [Security](https://aeoapi.dev/security)
+- [Terms of service](https://aeoapi.dev/terms)
+- [Privacy policy](https://aeoapi.dev/privacy)
+
+## API Evangelist rating
+
+**Kin Score 57.5** — strong · rubric 0.46.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 71.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 39.5 |
+| Access clarity | 51.5 |
+
+**Agent readiness 70.4** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | partial |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 23.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aeoapi-dev/](https://apis.io/providers/aeoapi-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AEO API: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/aeoapi-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
